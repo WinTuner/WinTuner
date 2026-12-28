@@ -108,6 +108,7 @@ The feature animations are drawn from scratch by [scripts/generate-readme-art.mj
 
 | Project or service | Used for |
 | --- | --- |
+| [Chris Titus Tech](https://github.com/christitustech) | Inspiration for the link-first profile README layout and realtime sections. No code, text or images were copied |
 | [Argus](https://github.com/Ray-lea/Argus) (AGPL-3.0) | Inspiration for the animated dark/light feature scenes. No code, text or images were copied |
 | [SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit) (GPL-3.0) | Inspiration for the feature grid of animated dark/light scenes. No code, text or images were copied |
 | [CV](https://thanatphong.is-a.dev/) (MIT, my own site) | Avatar in the banner, brand palette and pixel-art design tokens reused in the scenes |
