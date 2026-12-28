@@ -1,0 +1,66 @@
+name: README
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/readme.yml'
+      - 'README.tmpl.md'
+      - 'scripts/render-readme.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Render GitHub metrics
+        env:
+          INPUT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_USER: WinTuner
+          INPUT_REPOSITORIES_BATCH: '25'
+          INPUT_TEMPLATE: classic
+          INPUT_BASE: header, activity, community, repositories, metadata
+          INPUT_CONFIG_TIMEZONE: Asia/Bangkok
+          INPUT_PLUGIN_ISOCALENDAR: 'yes'
+          INPUT_PLUGIN_ISOCALENDAR_DURATION: full-year
+          INPUT_PLUGINS_ERRORS_FATAL: 'yes'
+        run: |
+          set -euo pipefail
+          # v3.34 image pinned by digest, same renderer behind lowlighter/metrics@v3.34.
+          image=ghcr.io/lowlighter/metrics@sha256:b8013996b12be3ea049fad2e18db6b31083575a197e43ed63a690a094b9164fb
+          for attempt in 1 2 3; do
+            if docker pull "$image"; then break; fi
+            if [ "$attempt" = 3 ]; then echo 'Metrics image pull failed' >&2; exit 1; fi
+            sleep $((attempt * 5))
+          done
+          renders=$(mktemp -d)
+          env_args=()
+          while IFS= read -r name; do env_args+=(--env "$name"); done < <(compgen -e INPUT_)
+          docker run --init --rm --volume "$renders:/renders" "${env_args[@]}" \
+            --env INPUT_OUTPUT_ACTION=none --env INPUT_FILENAME=github-metrics.svg "$image"
+          test -s "$renders/github-metrics.svg"
+          cp "$renders/github-metrics.svg" github-metrics.svg
+
+      - name: Render README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/render-readme.mjs
+
+      - name: Commit changes
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: 'chore: refresh profile README'
+          file_pattern: 'README.md github-metrics.svg'

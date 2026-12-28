@@ -1,58 +1,82 @@
-# Hi, I'm Nut 👋
-
-Backend & infrastructure — high-performance systems, RAG apps, latency work.
-
-CAMT CMU (Digital Industry Integration, GPA 3.40) · GMT+7 · co-founder & CTO of [Muanjai](https://line.me/R/ti/p/%40636owbhl)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-thanatphong.is--a.dev-58a6ff?style=flat&logo=vercel&logoColor=white)](https://thanatphong.is-a.dev/)
-[![ClassMate-AI](https://img.shields.io/badge/ClassMate--AI-live-9867f5?style=flat&logo=vercel&logoColor=white)](https://classmate-ai-psi.vercel.app)
-[![Email](https://img.shields.io/badge/Email-Thanatphong2719@gmail.com-ea4335?style=flat&logo=gmail&logoColor=white)](mailto:thanatphong2719@gmail.com)
-
----
-
-### 🎯 Focus
-
-- **[Muanjai](https://line.me/R/ti/p/%40636owbhl)** — Thai RAG compliance bot on LINE OA ([case study](https://thanatphong.is-a.dev/case-study/muanjai))
-- **[DormPlus](https://github.com/WinTuner/Dormplus-prototype)** — dorm billing inside LINE, from meter to confirmed slip ([live](https://line-app-iota.vercel.app))
-- **American Motors booking** — service-center appointments via LINE OA/LIFF
-- **[ClassMate-AI](https://github.com/WinTuner/ClassMate-AI)** — local-first RAG study assistant, PDFs stay in the browser ([live](https://classmate-ai-psi.vercel.app))
-- **[CV](https://github.com/WinTuner/CV)** — multilingual portfolio + blog ([live](https://thanatphong.is-a.dev/))
-
-Also: Kotlin/Ktor APIs · Go tooling ([DotDoctor](https://github.com/WinTuner/DotDoctor)) · C latency benches ([linux-vs-windows-latency](https://github.com/WinTuner/linux-vs-windows-latency))
-
----
-
-### 🛠️ Stack
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WinTuner/WinTuner/main/assets/banner.png" alt="Thanatphong Tarin (WinTuner)" width="700" />
+</p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,kotlin,java,py,ts,nodejs,nextjs,tailwind,postgres,supabase,docker,c,git,linux,vercel" alt="Tech Stack" />
-  </a>
+  Backend &amp; infrastructure · LINE OA bots · RAG systems · Go / TypeScript / Kotlin · Open Source
+</p>
+
+<p align="center">
+  <a href="https://thanatphong.is-a.dev/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PORTFOLIO-thanatphong.is--a.dev-2563eb?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1c1917" alt="Portfolio" /></a>
+  <a href="https://github.com/WinTuner" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GITHUB-WinTuner-24292f?style=for-the-badge&logo=github&logoColor=white&labelColor=1c1917" alt="GitHub" /></a>
+  <a href="https://line.me/R/ti/p/%40636owbhl" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/MUANJAI-@636owbhl-06c755?style=for-the-badge&logo=line&logoColor=white&labelColor=1c1917" alt="Muanjai LINE OA" /></a>
+  <a href="https://classmate-ai-psi.vercel.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/CLASSMATE--AI-live-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1c1917" alt="ClassMate-AI" /></a>
+  <a href="https://linktr.ee/Nattokun" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LINKTREE-Nattokun-16a34a?style=for-the-badge&logo=linktree&logoColor=white&labelColor=1c1917" alt="Linktree" /></a>
+  <a href="https://www.instagram.com/thanatphong1/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/INSTAGRAM-@thanatphong1-e1306c?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1c1917" alt="Instagram" /></a>
+  <a href="mailto:thanatphong2719@gmail.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/EMAIL-thanatphong2719@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1c1917" alt="Email" /></a>
+</p>
+
+## Latest on thanatphong.is-a.dev
+
+| Date | Article |
+| :--- | :--- |
+| Aug 12, 2026 | [สรุป Insight ธุรกิจยุคใหม่: ทำของมาขายยังไงให้ตรงใจลูกค้า แบบไม่ต้อง “มโน” ไปเอง](https://medium.com/@thanatphong2719/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-insight-%E0%B8%98%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%A2%E0%B8%B8%E0%B8%84%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-%E0%B8%97%E0%B8%B3%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%A2%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B9%84%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%95%E0%B8%A3%E0%B8%87%E0%B9%83%E0%B8%88%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%84%E0%B9%89%E0%B8%B2-%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%A1%E0%B9%82%E0%B8%99-%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%AD%E0%B8%87-b2df80fe1f36?source=rss-83fce55edff6------2) |
+| Jun 15, 2026 | [วิเคราะห์คลิป Mission To The Moon EP.2686](https://medium.com/@thanatphong2719/%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%84%E0%B8%A5%E0%B8%B4%E0%B8%9B-mission-to-the-moon-ep-2686-0df85effd462?source=rss-83fce55edff6------2) |
+| May 19, 2026 | [If You Were the One Hiring, Who Would You Choose?](https://medium.com/@thanatphong2719/if-you-were-the-one-hiring-who-would-you-choose-a4fc03ee37cf?source=rss-83fce55edff6------2) |
+| May 13, 2026 | [Code & Survive: ความท้าทายของ Software Developer ในวันที่ AI เขียนโค้ดไวกว่าเรา](https://medium.com/@thanatphong2719/code-survive-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%97%E0%B8%B2%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87-software-developer-%E0%B9%83%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-ai-%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94%E0%B9%84%E0%B8%A7%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B2-529428757dea?source=rss-83fce55edff6------2) |
+| May 05, 2026 | [Beyond Code: ทำไมผลิตภัณฑ์ที่ ‘เจ๋ง’ อย่างเดียว ถึงอาจพาบริษัทไปไม่รอด?](https://medium.com/@thanatphong2719/beyond-code-%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%B4%E0%B8%95%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%97%E0%B8%B5%E0%B9%88-%E0%B9%80%E0%B8%88%E0%B9%8B%E0%B8%87-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7-%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%88%E0%B8%9E%E0%B8%B2%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97%E0%B9%84%E0%B8%9B%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A3%E0%B8%AD%E0%B8%94-000c153dc557?source=rss-83fce55edff6------2) |
+
+## Open Source Activity
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### Active Projects
+- [krezio/roomy](https://github.com/krezio/roomy) - Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.
+- [Synergy-Tweaks/Original-Post-Install](https://github.com/Synergy-Tweaks/Original-Post-Install) - Original Post Install.
+- [kwanteks/NIC-Tweaker](https://github.com/kwanteks/NIC-Tweaker) - WinUI 3 desktop app for tuning Windows NIC / TCP / RSS settings. Remake of st1icky’s network adapter tweaker.
+- [Synergy-Tweaks/Website](https://github.com/Synergy-Tweaks/Website) - Official Website for SynergyOS and SynToolkit
+- [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS) - Simple Lightweight Playbook designed to enhance your Windows experience with performance optimizations and privacy improvements.
+
+</td>
+<td valign="top" width="50%">
+
+### Recent Pull Requests
+- [docs: tell users to turn Windows Security back on](https://github.com/Synergy-Tweaks/SynergyOS/pull/61) on [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS)
+- [Fix custom values in Foreground App Boost and show the numbers](https://github.com/Synergy-Tweaks/SynToolkit/pull/97) on [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit)
+- [Skip the SynToolkit install when it is already up to date](https://github.com/Synergy-Tweaks/SynergyOS/pull/60) on [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS)
+- [Do not show setup popups during a silent install](https://github.com/Synergy-Tweaks/SynToolkit/pull/96) on [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit)
+- [Restore the Windows default for the text input service](https://github.com/Synergy-Tweaks/SynergyOS/pull/59) on [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Recent Stars</strong></summary>
+
+- [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+- [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
+- [zen-browser/desktop](https://github.com/zen-browser/desktop) - Welcome to a calmer internet
+- [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit) - Post-installation control panel for SynergyOS. SynToolkit is a WinUI 3 (C#) toolkit built by Kwanteks under Synergy-Tweaks. After you install SynergyOS, use it as the control panel to shape the system to your liking: tweaks, apps, power plans, hardware info, and day-to-day fixes.
+- [krezio/roomy](https://github.com/krezio/roomy) - Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.
+
+</details>
+
+## GitHub Metrics
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WinTuner/WinTuner/main/github-metrics.svg" alt="GitHub Metrics" />
 </p>
 
 ---
 
-### 📌 Featured
-
-| Project | Stack | What it is |
-| ------- | ----- | ---------- |
-| [Muanjai](https://line.me/R/ti/p/%40636owbhl) ([details](https://thanatphong.is-a.dev/case-study/muanjai)) | Agentic AI, LINE API, Pathumma, pgvector, Docker | Compliance helper bot (LINE OA + Web), RAG Q&A in Thai |
-| [DormPlus](https://github.com/WinTuner/Dormplus-prototype) — [live](https://line-app-iota.vercel.app) | Node, LINE OA + LIFF, FastAPI, Postgres | Dorm billing & rent chasing: Flex bills, slip upload, owner confirm |
-| American Motors booking | TypeScript, Fastify, Prisma, Postgres, LIFF | Dealership service appointments: LINE booking, staff admin, reminders |
-| [ClassMate-AI](https://github.com/WinTuner/ClassMate-AI) — [live](https://classmate-ai-psi.vercel.app) | Next.js, TS, Supabase, ThaiLLM | Local-first RAG: IndexedDB + TF-IDF in the browser |
-| [CV / Portfolio](https://github.com/WinTuner/CV) — [live](https://thanatphong.is-a.dev/) | Next.js 16, React 19, TS, Tailwind v4 | Multilingual portfolio + blog, live GitHub widgets |
-
-### 🤝 Open Source
-
-| Project | Contribution |
-| ------- | ------------ |
-| [AutoOS](https://github.com/tinodin/AutoOS) (C#) | [8 merged](https://github.com/tinodin/AutoOS/pulls?q=is%3Apr+author%3AWinTuner+is%3Amerged): crash fixes, `.gitattributes`, app picks (Zed, MPC-HC, DS4Windows, WireGuard) |
-| [SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit) (C#) | [37 merged](https://github.com/Synergy-Tweaks/SynToolkit/pulls?q=is%3Apr+author%3AWinTuner+is%3Amerged): Thai translation, AudioMixer key, uninstaller tab, IMOD/AMD support, release + updater correctness, Nov hardening pass |
-| [SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS) (Batchfile) | [18 merged](https://github.com/Synergy-Tweaks/SynergyOS/pulls?q=is%3Apr+author%3AWinTuner+is%3Amerged): laptop brightness + GPU mode, script & installer fixes, placebo tweaks removed, Dependabot |
-
----
-
-### 📫 Connect
-
-🌐 [Portfolio](https://thanatphong.is-a.dev/) · 💬 [Muanjai LINE OA](https://line.me/R/ti/p/%40636owbhl) · 🤖 [ClassMate-AI](https://classmate-ai-psi.vercel.app)
-🔗 [Linktree](https://linktr.ee/Nattokun) · 📸 [Instagram](https://www.instagram.com/thanatphong1/) · ✉️ [Email](mailto:thanatphong2719@gmail.com)
+<p align="center">
+  <a href="https://thanatphong.is-a.dev/feed.xml">RSS</a> ·
+  <a href="https://thanatphong.is-a.dev/blog">Blog</a> ·
+  <a href="https://thanatphong.is-a.dev/">Portfolio</a> ·
+  <a href="https://linktr.ee/Nattokun">Linktree</a> ·
+  <a href="https://www.instagram.com/thanatphong1/">Instagram</a> ·
+  <a href="mailto:thanatphong2719@gmail.com">Email</a>
+</p>
