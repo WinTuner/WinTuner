@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280" role="img" aria-label="American Motors service booking: wizard step 2 of 4, quickest free times, and a morning slot grid where the selected time moves from 10:00 to 10:30">
+<style>
+text{font-family:'Segoe UI','Leelawadee UI','Noto Sans Thai','Noto Sans',Tahoma,Arial,sans-serif}
+.mono{font-family:'Cascadia Mono',Consolas,'SFMono-Regular','Courier New',monospace}
+
+@keyframes am-a{0%,40%{opacity:1}48%,100%{opacity:0}}
+@keyframes am-b{0%,48%{opacity:0}56%,92%{opacity:1}100%{opacity:0}}
+.am-a{animation:am-a 7s linear infinite}
+.am-b{animation:am-b 7s linear infinite}
+@keyframes am-btn{0%,100%{opacity:.75}50%{opacity:1}}
+.am-btn{animation:am-btn 3.2s ease-in-out infinite}
+@keyframes am-live{0%,100%{opacity:.35}50%{opacity:1}}
+.am-live{animation:am-live 2.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="439" height="279" rx="16" fill="#0b0f16" stroke="#263349" stroke-width="1"/>
+<text x="20" y="31" font-size="16" fill="#ffffff" font-weight="700">จองนัดกับเรา</text>
+<text x="20" y="47" font-size="9.5" fill="#9fb0c9">ขั้นที่ 2 จาก 4 · เลือกวันและเวลา</text>
+<rect x="300" y="24" width="24" height="5" rx="2.5" fill="#7cc4ff"/>
+<rect x="328" y="24" width="24" height="5" rx="2.5" fill="#7cc4ff"/>
+<rect x="356" y="24" width="24" height="5" rx="2.5" fill="#263349"/>
+<rect x="384" y="24" width="24" height="5" rx="2.5" fill="#263349"/>
+<text x="20" y="76" font-size="11" fill="#ffffff" font-weight="600">เวลาว่างเร็วที่สุด</text>
+<circle cx="132" cy="72" r="2.5" fill="#3fb950" class="am-live"/>
+<rect x="20" y="84" width="70" height="28" rx="9" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="55" y="102" font-size="10.5" fill="#eef2f8" text-anchor="middle">09:00</text>
+<rect x="98" y="84" width="70" height="28" rx="9" fill="#131a26" stroke="#7cc4ff" stroke-width="1"/><text x="133" y="102" font-size="10.5" fill="#7cc4ff" font-weight="600" text-anchor="middle">10:30</text>
+<rect x="176" y="84" width="70" height="28" rx="9" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="211" y="102" font-size="10.5" fill="#eef2f8" text-anchor="middle">13:00</text>
+<text x="20" y="136" font-size="12" fill="#ffffff" font-weight="700">เลือกเวลา · อา. 4 ม.ค. 2569</text>
+<text x="20" y="153" font-size="9" fill="#9fb0c9">ช่วงเช้า</text>
+<rect x="20" y="160" width="94" height="40" rx="10" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="67" y="179" font-size="10.5" fill="#eef2f8" font-weight="600" text-anchor="middle">09:00</text>
+<rect x="122" y="160" width="94" height="40" rx="10" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="169" y="179" font-size="10.5" fill="#eef2f8" font-weight="600" text-anchor="middle">09:30</text><text x="169" y="192" font-size="7.5" fill="#7d8da6" text-anchor="middle">ปิดรับแล้ว</text>
+<rect x="224" y="160" width="94" height="40" rx="10" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="271" y="179" font-size="10.5" fill="#eef2f8" font-weight="600" text-anchor="middle">10:00</text>
+<rect x="326" y="160" width="94" height="40" rx="10" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="373" y="179" font-size="10.5" fill="#eef2f8" font-weight="600" text-anchor="middle">10:30</text>
+<g class="am-a">
+<rect x="224" y="160" width="94" height="40" rx="10" fill="none" stroke="#7cc4ff" stroke-width="2"/>
+</g>
+<g class="am-b" opacity="0">
+<rect x="326" y="160" width="94" height="40" rx="10" fill="none" stroke="#7cc4ff" stroke-width="2"/>
+</g>
+<rect x="20" y="206" width="94" height="40" rx="10" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="67" y="225" font-size="10.5" fill="#eef2f8" font-weight="600" text-anchor="middle">11:00</text><text x="67" y="238" font-size="7.5" fill="#7d8da6" text-anchor="middle">ไม่ว่าง</text>
+<rect x="122" y="206" width="94" height="40" rx="10" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="169" y="225" font-size="10.5" fill="#eef2f8" font-weight="600" text-anchor="middle">11:30</text>
+<rect x="224" y="206" width="94" height="40" rx="10" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="271" y="225" font-size="10.5" fill="#eef2f8" font-weight="600" text-anchor="middle">13:00</text>
+<rect x="326" y="206" width="94" height="40" rx="10" fill="#131a26" stroke="#263349" stroke-width="1"/><text x="373" y="225" font-size="10.5" fill="#eef2f8" font-weight="600" text-anchor="middle">13:30</text>
+<text x="20" y="264" font-size="8.5" fill="#7d8da6">เวลานัดแสดงเป็นเวลาประมาณ</text>
+<rect x="300" y="246" width="120" height="28" rx="8" fill="#7cc4ff" class="am-btn"/>
+<text x="360" y="264" font-size="10.5" fill="#06121e" font-weight="600" text-anchor="middle">ยืนยันเวลา</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280" role="img" aria-label="DormPlus: a dorm invoice for room 302 with rent, water and electricity totals, and its status moving from unpaid to waiting for review to paid">
+<style>
+text{font-family:'Segoe UI','Leelawadee UI','Noto Sans Thai','Noto Sans',Tahoma,Arial,sans-serif}
+.mono{font-family:'Cascadia Mono',Consolas,'SFMono-Regular','Courier New',monospace}
+
+@keyframes dp-a{0%,26%{opacity:1}32%,100%{opacity:0}}
+@keyframes dp-b{0%,30%{opacity:0}36%,58%{opacity:1}64%,100%{opacity:0}}
+@keyframes dp-c{0%,62%{opacity:0}68%,96%{opacity:1}100%{opacity:0}}
+.dp-a{animation:dp-a 9s linear infinite}
+.dp-b{animation:dp-b 9s linear infinite}
+.dp-c{animation:dp-c 9s linear infinite}
+@keyframes dp-stamp{0%,64%{opacity:0;transform:scale(.4)}70%,94%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+.dp-stamp{animation:dp-stamp 9s ease infinite;transform-box:fill-box;transform-origin:center}
+@keyframes dp-slip{0%,28%{opacity:.25;transform:translateY(0)}40%,100%{opacity:1;transform:translateY(0)}}
+.dp-slip{animation:dp-slip 9s ease infinite}
+@keyframes dp-pulse{0%,100%{opacity:.6}50%{opacity:1}}
+.dp-pulse{animation:dp-pulse 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="439" height="279" rx="16" fill="#ffffff" stroke="#c0cede" stroke-width="1"/>
+<text x="20" y="29" font-size="14" fill="#0a1422" font-weight="700">DormPlus</text>
+<text x="120" y="29" font-size="9.5" fill="#46566e">บิลค่าหอใน LINE</text>
+<rect x="350" y="14" width="70" height="22" rx="11" fill="#e6eef7" stroke="#c0cede" stroke-width="1"/>
+<text x="385" y="29" font-size="9.5" fill="#16233a" text-anchor="middle">ห้อง 302</text>
+<rect x="18" y="48" width="272" height="214" rx="14" fill="#e6eef7" stroke="#c0cede" stroke-width="1"/>
+<text x="32" y="74" font-size="14" fill="#0a1422" font-weight="700">ใบแจ้งหนี้</text>
+<text x="32" y="90" font-size="9.5" fill="#46566e">รอบบิล พ.ย. 2569</text>
+<line x1="32" y1="100" x2="276" y2="100" stroke="#c0cede" stroke-width="1"/>
+<text x="32" y="121" font-size="10.5" fill="#46566e">ค่าเช่า</text><text x="274" y="121" font-size="10.5" fill="#16233a" text-anchor="end">3,500.00</text>
+<text x="32" y="141" font-size="10.5" fill="#46566e">ค่าน้ำ 5 หน่วย</text><text x="274" y="141" font-size="10.5" fill="#16233a" text-anchor="end">150.00</text>
+<text x="32" y="161" font-size="10.5" fill="#46566e">ค่าไฟ 112 หน่วย</text><text x="274" y="161" font-size="10.5" fill="#16233a" text-anchor="end">448.00</text>
+<line x1="32" y1="173" x2="276" y2="173" stroke="#c0cede" stroke-width="1"/>
+<text x="32" y="192" font-size="10.5" fill="#46566e">ยอดที่ต้องชำระ</text>
+<text x="32" y="214" font-size="18" fill="#0b63b0" font-weight="700">4,098.00 บาท</text>
+<text x="32" y="234" font-size="9" fill="#46566e">ครบกำหนด 5 ม.ค. 2569</text>
+<rect x="188" y="216" width="88" height="30" rx="8" fill="#0b63b0"/>
+<text x="232" y="235" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">แนบสลิป</text>
+<rect x="302" y="48" width="120" height="214" rx="14" fill="#e6eef7" stroke="#c0cede" stroke-width="1"/>
+<text x="316" y="72" font-size="11" fill="#0a1422" font-weight="600">สถานะบิล</text>
+<g class="dp-a" opacity="0">
+<rect x="312" y="86" width="100" height="28" rx="14" fill="#e6eef7" stroke="#46566e" stroke-width="1"/>
+<text x="362" y="104" font-size="10" fill="#46566e" font-weight="600" text-anchor="middle">ยังไม่ชำระ</text>
+</g>
+<g class="dp-b">
+<rect x="312" y="86" width="100" height="28" rx="14" fill="#e6eef7" stroke="#9a6700" stroke-width="1"/>
+<text x="362" y="104" font-size="8.5" fill="#9a6700" font-weight="600" text-anchor="middle">รอเจ้าของหอยืนยัน</text>
+</g>
+<g class="dp-c" opacity="0">
+<rect x="312" y="86" width="100" height="28" rx="14" fill="#e6eef7" stroke="#1a7f37" stroke-width="1"/>
+<text x="362" y="104" font-size="10" fill="#1a7f37" font-weight="600" text-anchor="middle">ชำระแล้ว</text>
+</g>
+<g class="dp-slip">
+<rect x="322" y="132" width="80" height="78" rx="8" fill="#ffffff" stroke="#c0cede" stroke-width="1"/>
+<text x="362" y="148" font-size="8.5" fill="#46566e" text-anchor="middle">สลิปโอน</text>
+<line x1="334" y1="158" x2="390" y2="158" stroke="#c0cede" stroke-width="1"/>
+<line x1="334" y1="168" x2="378" y2="168" stroke="#c0cede" stroke-width="1"/>
+<line x1="334" y1="178" x2="384" y2="178" stroke="#c0cede" stroke-width="1"/>
+<line x1="334" y1="188" x2="368" y2="188" stroke="#c0cede" stroke-width="1"/>
+<text x="362" y="202" font-size="8.5" fill="#16233a" text-anchor="middle" class="mono">4,098.00</text>
+</g>
+<g class="dp-stamp">
+<circle cx="394" cy="202" r="11" fill="#1a7f37"/>
+<path d="M388.5 202.5l4 4 7-8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="362" y="244" font-size="8.5" fill="#5c6d86" text-anchor="middle" class="dp-pulse">อัปเดตผ่าน LINE</text>
+</svg>

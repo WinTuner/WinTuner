@@ -10,6 +10,7 @@ on:
       - '.github/workflows/readme.yml'
       - 'README.tmpl.md'
       - 'scripts/render-readme.mjs'
+      - 'scripts/generate-readme-art.mjs'
 
 permissions:
   contents: write
@@ -54,6 +55,9 @@ jobs:
           test -s "$renders/github-metrics.svg"
           cp "$renders/github-metrics.svg" github-metrics.svg
 
+      - name: Draw README scenes
+        run: node scripts/generate-readme-art.mjs
+
       - name: Render README
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -63,4 +67,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: 'chore: refresh profile README'
-          file_pattern: 'README.md github-metrics.svg'
+          file_pattern: 'README.md github-metrics.svg docs/images/readme/*.svg'

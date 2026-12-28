@@ -1,22 +1,70 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/WinTuner/WinTuner/main/assets/banner.png" alt="Thanatphong Tarin (WinTuner)" width="700" />
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/WinTuner/WinTuner/main/assets/banner.png" alt="Thanatphong Tarin (WinTuner)" width="700" />
+
+# WinTuner
+
+Backend &amp; infrastructure · LINE OA bots · RAG systems · Go / TypeScript / Kotlin
+
+<p>
+  <a href="https://thanatphong.is-a.dev/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PORTFOLIO-thanatphong.is--a.dev-2563eb?style=flat-square&logo=vercel&logoColor=white&labelColor=1c1917" alt="Portfolio" /></a>
+  <a href="https://github.com/WinTuner" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GITHUB-WinTuner-24292f?style=flat-square&logo=github&logoColor=white&labelColor=1c1917" alt="GitHub" /></a>
+  <a href="https://line.me/R/ti/p/%40636owbhl" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/MUANJAI-@636owbhl-06c755?style=flat-square&logo=line&logoColor=white&labelColor=1c1917" alt="Muanjai LINE OA" /></a>
+  <a href="https://classmate-ai-psi.vercel.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/CLASSMATE--AI-live-7c3aed?style=flat-square&logo=vercel&logoColor=white&labelColor=1c1917" alt="ClassMate-AI" /></a>
+  <a href="https://linktr.ee/Nattokun" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LINKTREE-Nattokun-16a34a?style=flat-square&logo=linktree&logoColor=white&labelColor=1c1917" alt="Linktree" /></a>
+  <a href="https://www.instagram.com/thanatphong1/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/INSTAGRAM-@thanatphong1-e1306c?style=flat-square&logo=instagram&logoColor=white&labelColor=1c1917" alt="Instagram" /></a>
+  <a href="mailto:thanatphong2719@gmail.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/EMAIL-thanatphong2719@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white&labelColor=1c1917" alt="Email" /></a>
 </p>
 
-<p align="center">
-  Backend &amp; infrastructure · LINE OA bots · RAG systems · Go / TypeScript / Kotlin · Open Source
-</p>
+</div>
 
-<p align="center">
-  <a href="https://thanatphong.is-a.dev/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PORTFOLIO-thanatphong.is--a.dev-2563eb?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1c1917" alt="Portfolio" /></a>
-  <a href="https://github.com/WinTuner" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GITHUB-WinTuner-24292f?style=for-the-badge&logo=github&logoColor=white&labelColor=1c1917" alt="GitHub" /></a>
-  <a href="https://line.me/R/ti/p/%40636owbhl" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/MUANJAI-@636owbhl-06c755?style=for-the-badge&logo=line&logoColor=white&labelColor=1c1917" alt="Muanjai LINE OA" /></a>
-  <a href="https://classmate-ai-psi.vercel.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/CLASSMATE--AI-live-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1c1917" alt="ClassMate-AI" /></a>
-  <a href="https://linktr.ee/Nattokun" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LINKTREE-Nattokun-16a34a?style=for-the-badge&logo=linktree&logoColor=white&labelColor=1c1917" alt="Linktree" /></a>
-  <a href="https://www.instagram.com/thanatphong1/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/INSTAGRAM-@thanatphong1-e1306c?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1c1917" alt="Instagram" /></a>
-  <a href="mailto:thanatphong2719@gmail.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/EMAIL-thanatphong2719@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1c1917" alt="Email" /></a>
-</p>
+## What I'm building
 
-## Latest on thanatphong.is-a.dev
+<table>
+<tr>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/readme/muanjai-dark.svg">
+  <img src="docs/images/readme/muanjai-light.svg" width="390" alt="Muanjai LINE OA: a Thai question about a licence expiry gets a grounded answer, then a reminder card for a document that expires in 18 days">
+</picture>
+<br>
+<b>Muanjai</b> · Thai compliance assistant on LINE. Tracks document expiry dates, answers questions from the user's own uploaded documents, and sends reminder cards before a licence lapses.
+<a href="https://line.me/ti/p/%40636owbhl">LINE OA</a> · <a href="https://thanatphong.is-a.dev/case-study/muanjai">case study</a>
+</td>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/readme/dormplus-dark.svg">
+  <img src="docs/images/readme/dormplus-light.svg" width="390" alt="DormPlus: a dorm invoice for room 302 with rent, water and electricity, and its status moving from unpaid to waiting for owner review to paid">
+</picture>
+<br>
+<b>DormPlus</b> · Dorm billing inside LINE. Meter readings become an itemised invoice; tenants upload a transfer slip and the owner confirms it with a receipt.
+<a href="https://line-app-iota.vercel.app">live</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/readme/american-motors-dark.svg">
+  <img src="docs/images/readme/american-motors-light.svg" width="390" alt="American Motors booking: LINE LIFF wizard step 2 of 4, quickest free times, and a morning slot grid with the selected time moving from 10:00 to 10:30">
+</picture>
+<br>
+<b>American Motors booking</b> · Service-centre appointments via LINE OA and LIFF. Live slot availability, rescheduling, customer reminders and a staff admin view.
+</td>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/readme/cv-dark.svg">
+  <img src="docs/images/readme/cv-light.svg" width="390" alt="CV portfolio: the WIN TUNER header and hero copy cycling through English, Thai, Japanese and Chinese">
+</picture>
+<br>
+<b>CV</b> · Multilingual portfolio and blog in English, Thai, Japanese and Chinese, with live GitHub widgets and pixel-art scenes.
+<a href="https://thanatphong.is-a.dev/">live</a> · <a href="https://github.com/WinTuner/CV">source</a>
+</td>
+</tr>
+</table>
+
+<sub>Illustrative animations built from the apps, not recordings. Sample data; animations stay still when reduced motion is on.</sub>
+
+## Latest writing
 
 | Date | Article |
 | :--- | :--- |
@@ -26,13 +74,13 @@
 | May 13, 2026 | [Code & Survive: ความท้าทายของ Software Developer ในวันที่ AI เขียนโค้ดไวกว่าเรา](https://medium.com/@thanatphong2719/code-survive-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%97%E0%B8%B2%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87-software-developer-%E0%B9%83%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-ai-%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94%E0%B9%84%E0%B8%A7%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B2-529428757dea?source=rss-83fce55edff6------2) |
 | May 05, 2026 | [Beyond Code: ทำไมผลิตภัณฑ์ที่ ‘เจ๋ง’ อย่างเดียว ถึงอาจพาบริษัทไปไม่รอด?](https://medium.com/@thanatphong2719/beyond-code-%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%B4%E0%B8%95%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%97%E0%B8%B5%E0%B9%88-%E0%B9%80%E0%B8%88%E0%B9%8B%E0%B8%87-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7-%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%88%E0%B8%9E%E0%B8%B2%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97%E0%B9%84%E0%B8%9B%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A3%E0%B8%AD%E0%B8%94-000c153dc557?source=rss-83fce55edff6------2) |
 
-## Open Source Activity
+## Open source activity
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-### Active Projects
+### Recently active
 - [krezio/roomy](https://github.com/krezio/roomy) - Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.
 - [Synergy-Tweaks/Original-Post-Install](https://github.com/Synergy-Tweaks/Original-Post-Install) - Original Post Install.
 - [kwanteks/NIC-Tweaker](https://github.com/kwanteks/NIC-Tweaker) - WinUI 3 desktop app for tuning Windows NIC / TCP / RSS settings. Remake of st1icky’s network adapter tweaker.
@@ -42,7 +90,7 @@
 </td>
 <td valign="top" width="50%">
 
-### Recent Pull Requests
+### Recent pull requests
 - [docs: tell users to turn Windows Security back on](https://github.com/Synergy-Tweaks/SynergyOS/pull/61) on [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS)
 - [Fix custom values in Foreground App Boost and show the numbers](https://github.com/Synergy-Tweaks/SynToolkit/pull/97) on [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit)
 - [Skip the SynToolkit install when it is already up to date](https://github.com/Synergy-Tweaks/SynergyOS/pull/60) on [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS)
@@ -54,7 +102,7 @@
 </table>
 
 <details>
-<summary><strong>Recent Stars</strong></summary>
+<summary><strong>Recent stars</strong></summary>
 
 - [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 - [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
@@ -64,11 +112,17 @@
 
 </details>
 
-## GitHub Metrics
+## Live GitHub stats
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/WinTuner/WinTuner/main/github-metrics.svg" alt="GitHub Metrics" />
 </p>
+
+<sub>Latest writing, open source activity and GitHub stats refresh daily from live data by GitHub Actions.</sub>
+
+## Credits
+
+The feature animations above are generated from scratch by [scripts/generate-readme-art.mjs](scripts/generate-readme-art.mjs). The idea of animated, dark/light README scenes was inspired by [Argus](https://github.com/Ray-lea/Argus) and [SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit); no code or assets from either project were copied. The banner uses the avatar from my own [CV](https://thanatphong.is-a.dev/) site.
 
 ---
 

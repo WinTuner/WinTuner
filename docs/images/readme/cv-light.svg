@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280" role="img" aria-label="CV portfolio: the WIN TUNER header and hero copy cycling through English, Thai, Japanese and Chinese">
+<style>
+text{font-family:'Segoe UI','Leelawadee UI','Noto Sans Thai','Noto Sans',Tahoma,Arial,sans-serif}
+.mono{font-family:'Cascadia Mono',Consolas,'SFMono-Regular','Courier New',monospace}
+
+@keyframes cv-l1{0%,20%{opacity:1}25%,97%{opacity:0}100%{opacity:1}}
+@keyframes cv-l2{0%,22%{opacity:0}27%,45%{opacity:1}50%,100%{opacity:0}}
+@keyframes cv-l3{0%,47%{opacity:0}52%,70%{opacity:1}75%,100%{opacity:0}}
+@keyframes cv-l4{0%,72%{opacity:0}77%,95%{opacity:1}100%{opacity:0}}
+.cv-l1{animation:cv-l1 12s linear infinite}
+.cv-l2{animation:cv-l2 12s linear infinite}
+.cv-l3{animation:cv-l3 12s linear infinite}
+.cv-l4{animation:cv-l4 12s linear infinite}
+@keyframes cv-blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cv-blink{animation:cv-blink 1.1s steps(1) infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="439" height="279" rx="16" fill="#ffffff" stroke="#c0cede" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="439" height="29" rx="0" fill="#e6eef7"/>
+<line x1="0" y1="30" x2="440" y2="30" stroke="#c0cede" stroke-width="1"/>
+<circle cx="18" cy="15" r="3.5" fill="#cf222e"/>
+<circle cx="31" cy="15" r="3.5" fill="#9a6700"/>
+<circle cx="44" cy="15" r="3.5" fill="#1a7f37"/>
+<rect x="110" y="7" width="220" height="16" rx="8" fill="#ffffff" stroke="#c0cede" stroke-width="1"/>
+<text x="220" y="19" font-size="8.5" fill="#46566e" text-anchor="middle" class="mono">thanatphong.is-a.dev</text>
+<text x="20" y="51" font-size="12" fill="#0a1422" font-weight="700">WIN</text>
+<text x="50" y="51" font-size="12" fill="#46566e" font-weight="700">TUNER</text>
+<text x="208" y="50" font-size="7.5" fill="#0b63b0" font-weight="600">HOME</text>
+<line x1="208" y1="57" x2="226" y2="57" stroke="#0b63b0" stroke-width="1.5"/>
+<text x="254" y="50" font-size="7.5" fill="#46566e">RESUME</text>
+<text x="304" y="50" font-size="7.5" fill="#46566e">PROJECTS</text>
+<text x="358" y="50" font-size="7.5" fill="#46566e">BLOG</text>
+<g class="cv-l1" opacity="1">
+<text x="24" y="90" font-size="10" fill="#46566e" font-weight="600">Thanatphong Tarin</text>
+<text x="24" y="122" font-size="21" fill="#0a1422" font-weight="700">Forging digital</text>
+<text x="24" y="150" font-size="21" fill="#0b63b0" font-weight="700">interfaces &amp; systems</text>
+<rect x="24" y="170" width="134" height="32" rx="8" fill="#0b63b0"/>
+<text x="91" y="190" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="middle">Explore projects</text>
+<rect x="166" y="170" width="90" height="32" rx="8" fill="none" stroke="#c0cede" stroke-width="1"/>
+<text x="211" y="190" font-size="9.5" fill="#16233a" text-anchor="middle">Resume</text>
+<circle cx="29" cy="229" r="3" fill="#1a7f37"/>
+<text x="38" y="232" font-size="9.5" fill="#46566e">Chiang Mai, Thailand</text>
+<rect x="384" y="38" width="40" height="20" rx="10" fill="#e6eef7" stroke="#c0cede" stroke-width="1"/>
+<text x="404" y="52" font-size="8.5" fill="#16233a" font-weight="600" text-anchor="middle">EN</text>
+</g>
+<g class="cv-l2" opacity="0">
+<text x="24" y="90" font-size="10" fill="#46566e" font-weight="600">ธณัฐพงค์ ทะรินทร์</text>
+<text x="24" y="122" font-size="21" fill="#0a1422" font-weight="700">กำลัง</text>
+<text x="24" y="150" font-size="21" fill="#0b63b0" font-weight="700">สร้างสรรค์ระบบ</text>
+<rect x="24" y="170" width="134" height="32" rx="8" fill="#0b63b0"/>
+<text x="91" y="190" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="middle">ดูโปรเจกต์</text>
+<rect x="166" y="170" width="90" height="32" rx="8" fill="none" stroke="#c0cede" stroke-width="1"/>
+<text x="211" y="190" font-size="9.5" fill="#16233a" text-anchor="middle">เรซูเม่</text>
+<circle cx="29" cy="229" r="3" fill="#1a7f37"/>
+<text x="38" y="232" font-size="9.5" fill="#46566e">เชียงใหม่ ประเทศไทย</text>
+<rect x="384" y="38" width="40" height="20" rx="10" fill="#e6eef7" stroke="#c0cede" stroke-width="1"/>
+<text x="404" y="52" font-size="8.5" fill="#16233a" font-weight="600" text-anchor="middle">TH</text>
+</g>
+<g class="cv-l3" opacity="0">
+<text x="24" y="90" font-size="10" fill="#46566e" font-weight="600">Thanatphong Tarin</text>
+<text x="24" y="122" font-size="21" fill="#0a1422" font-weight="700">今、</text>
+<text x="24" y="150" font-size="20" fill="#0b63b0" font-weight="700">インターフェースとシステム</text>
+<rect x="24" y="170" width="134" height="32" rx="8" fill="#0b63b0"/>
+<text x="91" y="190" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="middle">プロジェクトを見る</text>
+<rect x="166" y="170" width="90" height="32" rx="8" fill="none" stroke="#c0cede" stroke-width="1"/>
+<text x="211" y="190" font-size="9.5" fill="#16233a" text-anchor="middle">履歴書</text>
+<circle cx="29" cy="229" r="3" fill="#1a7f37"/>
+<text x="38" y="232" font-size="9.5" fill="#46566e">タイ・チェンマイ</text>
+<rect x="384" y="38" width="40" height="20" rx="10" fill="#e6eef7" stroke="#c0cede" stroke-width="1"/>
+<text x="404" y="52" font-size="8.5" fill="#16233a" font-weight="600" text-anchor="middle">JA</text>
+</g>
+<g class="cv-l4" opacity="0">
+<text x="24" y="90" font-size="10" fill="#46566e" font-weight="600">Thanatphong Tarin</text>
+<text x="24" y="122" font-size="21" fill="#0a1422" font-weight="700">正在</text>
+<text x="24" y="150" font-size="20" fill="#0b63b0" font-weight="700">构建界面与系统</text>
+<rect x="24" y="170" width="134" height="32" rx="8" fill="#0b63b0"/>
+<text x="91" y="190" font-size="9.5" fill="#ffffff" font-weight="600" text-anchor="middle">查看项目</text>
+<rect x="166" y="170" width="90" height="32" rx="8" fill="none" stroke="#c0cede" stroke-width="1"/>
+<text x="211" y="190" font-size="9.5" fill="#16233a" text-anchor="middle">简历</text>
+<circle cx="29" cy="229" r="3" fill="#1a7f37"/>
+<text x="38" y="232" font-size="9.5" fill="#46566e">泰国·清迈</text>
+<rect x="384" y="38" width="40" height="20" rx="10" fill="#e6eef7" stroke="#c0cede" stroke-width="1"/>
+<text x="404" y="52" font-size="8.5" fill="#16233a" font-weight="600" text-anchor="middle">ZH</text>
+</g>
+<circle cx="398" cy="100" r="2" fill="#0b63b0" opacity="0.25"/><circle cx="416" cy="126" r="1.5" fill="#0b63b0" opacity="0.25"/><circle cx="386" cy="156" r="1.8" fill="#0b63b0" opacity="0.25"/><circle cx="408" cy="188" r="1.4" fill="#0b63b0" opacity="0.25"/><circle cx="372" cy="118" r="1.2" fill="#0b63b0" opacity="0.25"/>
+<rect x="24" y="118" width="2" height="36" rx="0" fill="#0b63b0" opacity="0.01" class="cv-blink"/>
+</svg>
