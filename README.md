@@ -122,7 +122,19 @@ Backend &amp; infrastructure · LINE OA bots · RAG systems · Go / TypeScript /
 
 ## Credits
 
-The feature animations above are generated from scratch by [scripts/generate-readme-art.mjs](scripts/generate-readme-art.mjs). The idea of animated, dark/light README scenes was inspired by [Argus](https://github.com/Ray-lea/Argus) and [SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit); no code or assets from either project were copied. The banner uses the avatar from my own [CV](https://thanatphong.is-a.dev/) site.
+The feature animations are drawn from scratch by [scripts/generate-readme-art.mjs](scripts/generate-readme-art.mjs), with UI copy and sample data from my own projects (Muanjai, DormPlus, American Motors booking and CV).
+
+| Project or service | Used for |
+| --- | --- |
+| [Argus](https://github.com/Ray-lea/Argus) (AGPL-3.0) | Inspiration for the animated dark/light feature scenes. No code, text or images were copied |
+| [SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit) (GPL-3.0) | Inspiration for the feature grid of animated dark/light scenes. No code, text or images were copied |
+| [CV](https://thanatphong.is-a.dev/) (MIT, my own site) | Avatar in the banner, brand palette and pixel-art design tokens reused in the scenes |
+| [shields.io](https://shields.io/), [Simple Icons](https://simpleicons.org/) | Header badges and the logos inside them |
+| [lowlighter/metrics](https://github.com/lowlighter/metrics) (MIT) | `github-metrics.svg`, rendered daily in the workflow |
+| [actions/checkout](https://github.com/actions/checkout) and [git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) (MIT) | GitHub Actions steps that rebuild and commit the README daily |
+| [GitHub Actions](https://github.com/features/actions) | Scheduled daily refresh of the realtime sections |
+
+No third-party fonts are embedded; text in the SVG scenes uses the viewer's system font stack.
 
 ---
 
