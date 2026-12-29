@@ -91,11 +91,11 @@ Backend &amp; infrastructure · LINE OA bots · RAG systems · Go / TypeScript /
 <td valign="top" width="50%">
 
 ### Recent pull requests
+- [Do not leave installs, uninstalls and display changes half done](https://github.com/Synergy-Tweaks/SynToolkit/pull/100) on [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit)
+- [Fix tweaks that reported success but did nothing](https://github.com/Synergy-Tweaks/SynToolkit/pull/99) on [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit)
+- [Fix journal, configuration, uninstaller and UI edge cases](https://github.com/Synergy-Tweaks/SynToolkit/pull/98) on [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit)
 - [docs: tell users to turn Windows Security back on](https://github.com/Synergy-Tweaks/SynergyOS/pull/61) on [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS)
 - [Fix custom values in Foreground App Boost and show the numbers](https://github.com/Synergy-Tweaks/SynToolkit/pull/97) on [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit)
-- [Skip the SynToolkit install when it is already up to date](https://github.com/Synergy-Tweaks/SynergyOS/pull/60) on [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS)
-- [Do not show setup popups during a silent install](https://github.com/Synergy-Tweaks/SynToolkit/pull/96) on [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit)
-- [Restore the Windows default for the text input service](https://github.com/Synergy-Tweaks/SynergyOS/pull/59) on [Synergy-Tweaks/SynergyOS](https://github.com/Synergy-Tweaks/SynergyOS)
 
 </td>
 </tr>
