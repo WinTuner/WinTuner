@@ -104,11 +104,11 @@ Backend &amp; infrastructure · LINE OA bots · RAG systems · Go / TypeScript /
 <details>
 <summary><strong>Recent stars</strong></summary>
 
+- [AzPepoze/linux-wallpaperengine](https://github.com/AzPepoze/linux-wallpaperengine) - Run Wallpaper Engine animated wallpapers on Linux (Wayland, X11, GNOME). Written in C++ with Sokol
 - [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 - [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
 - [zen-browser/desktop](https://github.com/zen-browser/desktop) - Welcome to a calmer internet
 - [Synergy-Tweaks/SynToolkit](https://github.com/Synergy-Tweaks/SynToolkit) - Post-installation control panel for SynergyOS. SynToolkit is a WinUI 3 (C#) toolkit built by Kwanteks under Synergy-Tweaks. After you install SynergyOS, use it as the control panel to shape the system to your liking: tweaks, apps, power plans, hardware info, and day-to-day fixes.
-- [krezio/roomy](https://github.com/krezio/roomy) - Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.
 
 </details>
 
